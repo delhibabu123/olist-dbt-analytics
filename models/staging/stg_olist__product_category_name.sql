@@ -4,9 +4,10 @@ with source as (
 
 renamed as (
     select
-        product_category_name,
-        product_category_name_english
+        c1 as product_category_name,
+        c2 as product_category_name_english
     from source
+    where c1 !='product_category_name'
 )
 
 select * from renamed
