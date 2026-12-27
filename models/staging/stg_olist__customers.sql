@@ -7,7 +7,7 @@ renamed as(
         customer_id,
         customer_unique_id,
         customer_zip_code_prefix,
-        customer-city,
+        customer_city,
         customer_state
     from source
 )
